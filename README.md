@@ -1,52 +1,38 @@
 # Shaper
 
-**Shaper is a free prompt that helps you turn a fuzzy idea into a foothold — a bit of firm ground you can keep and build on.**
+**Shaper is a free prompt that helps you get clear on what you want to achieve, before you hand anything to AI.**
 
-You tell it what you want to achieve. It asks you questions — one at a time — until four things are clear:
+Every AI system is only as good as what you put in. Shaper is the first input: why the thing exists. It runs a short conversation with you, the way a good manager briefs a new hire, and asks one question at a time until three things are clear:
 
-- **Goal** — what you want, and why it matters now
-- **Success** — how you'll know it worked
-- **Boundaries** — what's off limits
-- **The fog** — what's already clear, where you already have solid ground, and what's still unclear
+- **Goal**: what you want to achieve, and why it matters now
+- **Success**: how you'll know it worked
+- **Boundaries**: what's off limits
 
-Then it hands you a short **foothold** you can save — the four parts above, written down. That's the whole job.
+What it gives you is your **foothold**: that shared understanding, written down. It doesn't plan, schedule or do the work. It's the foundation you'll give every agent that works on your goal later.
 
-**Why start here.** Anything you build with an AI tool is only as good as what you ask it for: a fuzzy idea in, a fuzzy result out. Shaper is the step *before* the asking — it gets you clear on why the thing exists, so everything you make next has something solid to aim at. It doesn't make plans or to-do lists, and it doesn't install anything: the foothold is simply a document for you to keep.
-
-This is a small, first version of a bigger tool. It's the companion to episode 1 — later episodes build on your foothold and show how to put it to work in the AI tools you use.
+Shaper is the giveaway of episode 1 of the series. In the next episode you hand your foothold to your first agent.
 
 ## How to use it
 
-It's one prompt. Nothing to install, no account beyond the chat tool you already use. Works the same in **ChatGPT, Claude, Copilot, and Gemini**.
+It's one prompt. Nothing to install.
 
-1. **Open [`prompt.md`](prompt.md)** and copy everything in it.
-   *(On this page, click `prompt.md`, then use the copy button at the top right of the file.)*
-2. **Open a new, empty chat** in ChatGPT, Claude, Copilot, or Gemini.
-3. **Paste the prompt** and send it.
-4. Shaper says hello and asks its first question. **Answer honestly, one question at a time.** If you don't know something, say so — "I don't know yet" is a real answer, and it has a place to go.
-5. After a handful of questions, Shaper gives you your finished **foothold**.
-6. **Copy that foothold and keep it** — in a note, a document, wherever you'll find it again.
+1. Open [`prompt.md`](prompt.md) and copy everything in it. *(On GitHub: open the file and use the copy button at the top right.)*
+2. Open a new, empty chat in **ChatGPT** or **Claude**.
+3. Paste the prompt and send it.
+4. Answer Shaper's questions, one at a time. "I don't know yet" is a fine answer; it has a place to go.
+5. After a handful of questions you get your foothold.
+6. **Copy it and keep it**, in a note or a document you'll find again.
 
-A tip: give it a real goal, not a test one. The more honest you are, the more useful the result.
+You can write in your own language. Shaper answers in it too; only the four headings stay in English.
 
-### Starting from your goal right away
+Want to stop early? Say "done" and you get your foothold as it stands.
 
-If you already know roughly what you want, you can paste the prompt and your goal together, for example:
+## Your foothold
 
-> *(the pasted prompt)*
->
-> I want to start selling my woodwork online next year.
-
-Shaper will pick up from there instead of asking what you want to work on.
-
-## Your foothold — and why to keep it
-
-Your foothold looks like this:
+It looks like this:
 
 ```
-────────────────────────────
-SHAPER FOOTHOLD · selling my woodwork online
-────────────────────────────
+SHAPER FOOTHOLD · selling my woodwork online · v1
 
 GOAL
 ...
@@ -57,25 +43,37 @@ SUCCESS
 BOUNDARIES
 ...
 
-THE FOG
-Clear: ...
-First footholds: ...
-Still foggy: ...
-────────────────────────────
-Keep this foothold. Later steps build on it.
+FOG
+...
 ```
 
-**Keep it.** This foothold is your foundation. In later episodes we build on exactly this — so the clearer it is now, the more you'll get out of what comes next. You can always paste it back into a fresh chat to pick up where you left off.
+The **fog** is what's still open. That's not a failure; it's an honest map of what you don't know yet.
 
-*(Inside The fog, "First footholds" are the specific spots where you already have solid ground — the toeholds within your foothold.)*
+After the foothold, Shaper asks two things:
 
-## Good to know
+- **Do you want to see it as a picture?** Say yes and you get your foothold as a simple drawing with four cards. In Claude it appears as an artifact, in ChatGPT in canvas. It only shows what's in your foothold.
+- **Do you want to share it?** See below.
 
-- **No installation, no sign-up, no cost.** It's just text you paste.
-- **Your answers stay in your own chat** — with whichever tool you use. Shaper is only the prompt; it sends nothing anywhere.
-- **Use it as often as you like**, for anything — a business idea, a personal project, a decision you're chewing on.
-- **Adapt it freely.** It's yours to copy and change.
+### Changing it later
 
-## Examples
+Paste your foothold into a new chat together with the prompt. Shaper asks what you want to change about your goal, success or boundaries, and gives it back as the next version (v2, v3).
 
-Curious what a real session looks like? The [`tests/`](tests) folder has three full transcripts — a business goal, a personal one, and a deliberately vague one — showing the questions and the foothold each produced.
+## Sharing with the community
+
+If you want, Shaper writes an anonymised version of your foothold: no names, companies, places, customers or amounts. It lists what it removed, so you can check it. You then post it yourself in [Discussions, "Show what you shaped"](https://github.com/PF-Design-Labs/shaper/discussions). You need a free GitHub account for that.
+
+Shaper never posts anything for you. **Whatever you post is public, so read it before you post.** Posts that still contain personal details are removed.
+
+## Privacy
+
+Shaper itself sends nothing to anyone. It's only text you paste.
+
+Your conversation is stored by the chat tool you use, under that tool's privacy settings. If your goal involves sensitive information, keep the details general: "a client" instead of a name works just as well for Shaper.
+
+## Where it works
+
+Tested in **ChatGPT** and **Claude**. It should also work in other assistants such as Copilot and Gemini, without the picture.
+
+## Adapt it
+
+It's yours to copy and change. If you build on it, I'd love to see what you made.
